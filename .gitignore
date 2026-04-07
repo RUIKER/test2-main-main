@@ -37,3 +37,11 @@ Thumbs.db
 !data/**
 !.vscode/
 !.vscode/**
+
+# Re-ignore heavyweight local artifacts under tracked data tree.
+data/subset_data/**
+
+# Runtime/generated artifacts.
+results/**
+src/.numba_cache/
+src/__pycache__/
